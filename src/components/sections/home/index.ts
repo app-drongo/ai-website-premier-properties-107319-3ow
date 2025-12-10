@@ -1,0 +1,8 @@
+export { default as Hero } from './Hero.js'
+export { default as Search } from './Search.js'
+export { default as Featuredproperties } from './Featuredproperties.js'
+export { default as Propertylistings } from './Propertylistings.js'
+export { default as Stats } from './Stats.js'
+export { default as About } from './About.js'
+export { default as Testimonials } from './Testimonials.js'
+export { default as Contact } from './Contact.js'
